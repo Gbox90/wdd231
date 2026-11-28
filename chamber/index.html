@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kissimmee Chamber of Commerce | Home</title>
+
+    <meta name="description"
+        content="Welcome to the Kissimmee Chamber of Commerce. Discover local events, businesses, community resources, and opportunities to connect.">
+
+    <meta name="author" content="Greisa Cajas">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Kissimmee Chamber of Commerce | Home">
+    <meta property="og:description"
+        content="Connect with local businesses and discover what's happening in Kissimmee, Florida.">
+    <meta property="og:image"
+        content="https://gbox90.github.io/wdd231/chamber/images/chamber-logo.svg">
+    <meta property="og:url"
+        content="https://gbox90.github.io/wdd231/chamber/index.html">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <!-- JavaScript -->
+    <script src="config.js" defer><script>
+    <script src="scripts/home.js" defer></script>
+
+    <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/chamber-logo.svg"
+            alt="Kissimmee Chamber of Commerce Logo" width="24" height="24">
+
+        <span>Kissimmee Chamber of Commerce</span>
+
+        <button id="ham-menu" class="hamburger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-bar">Menu</button>
+    </header>
+
+    <!-- Navigation -->
+    <nav id="nav-bar" class="navigation">
+        <ul>
+            <li class="current"><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="directory.html">Directory</a></li>
+            <li><a href="join.html">Join</a></li>
+            <li><a href="discover.html">Discover</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <h1>Kissimmee Chamber of Commerce</h1>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <img src="images/kissimmee-hero.webp"
+                alt="A welcoming view of Kissimmee, Florida">
+
+            <div class="hero-content">
+                <h2>Discover. Connect. Grow.</h2>
+                <p>Supporting local businesses and strengthening our community.</p>
+                <a href="join.html" class="join-button">Join the Chamber</a>
+            </div>
+        </section>
+
+        <!-- Current Events Section -->
+        <section class="events">
+            <h2>Current Events</h2>
+
+            <p>Discover upcoming events and opportunities to connect with our community.</p>
+
+            <div id="events-container">
+                <!-- Event information will go here -->
+            </div>
+        </section>
+
+        <!-- Weather Section -->
+        <section class="weather">
+            <h2>Local Weather</h2>
+
+            <div id="weather-container">
+                <h3>Current Weather</h3>
+                <p id="temperature">Loading temperature...</p>
+                <p id="description">Loading weather conditions...</p>
+            </div>
+
+            <div id="forecast-container">
+                <h3>Three-Day Forecast</h3>
+                <div id="forecast">
+                    <!-- Forecast information will go here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Business Spotlights Section -->
+        <section class="spotlights">
+            <h2>Business Spotlights</h2>
+
+            <div id="spotlight-container">
+                <!-- Business spotlight cards will go here -->
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            <span id="currentyear"></span>
+            &copy; Kissimmee Chamber of Commerce |
+            407-000-0000 | Greisa Cajas | WDD 231
+        </p>
+
+        <p><span id="lastModified"></span></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,1 @@
+const API_KEY = '80a5664f02dc81ac6e5872f152a4975a';
