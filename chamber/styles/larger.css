@@ -1,3 +1,4 @@
+
 @media only screen and (min-width: 38rem) {
 
     header,
@@ -11,8 +12,6 @@
     header {
         grid-template-columns: 24px auto;
     }
-
-
 
     .navigation {
         display: block;
@@ -30,54 +29,53 @@
         border: none;
     }
 
-    
-}
+    /* Home Page Desktop Layout */
 
+    .hero {
+        display: grid;
+    }
 
-/* Home Page Desktop Layout */
+    .hero img {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+    }
 
-.hero {
-    display: grid;
-}
+    .hero-content {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+        align-self: center;
+        justify-self: end;
+        margin-right: 5%;
+        max-width: 350px;
+        border-radius: 10px;
+        background-color: rgba(219, 245, 222, 0.95);
+    }
 
-.hero img {
-    grid-column: 1 / 2;
-    grid-row: 1 / 2;
-}
+    .events,
+    .weather,
+    .spotlights {
+        margin: 1rem auto;
+        max-width: 1200px;
+    }
 
-.hero-content {
-    grid-column: 1 / 2;
-    grid-row: 1 / 2;
-    align-self: center;
-    justify-self: end;
-    margin-right: 5%;
-    max-width: 350px;
-    border-radius: 10px;
-    background-color: rgba(219, 245, 222, 0.95);
-}
+    #forecast {
+        grid-template-columns: repeat(3, 1fr);
+    }
 
-.events,
-.weather,
-.spotlights {
-    margin: 1rem auto;
-    max-width: 1200px;
-}
+    /* Join Page Desktop Layout */
 
-#forecast {
-    grid-template-columns: repeat(3, 1fr);
-}
+    .membership-cards {
+        grid-template-columns: 1fr 1fr;
+    }
 
-.membership-cards {
-    grid-template-columns: 1fr 1fr;
-}
+    .member-card {
+        text-align: center;
+    }
 
-.member-card {
-    text-align: center;
-}
-
-.join-layout {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 2rem;
-    align-items: start;
+    .join-layout {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 2rem;
+        align-items: start;
+    }
 }

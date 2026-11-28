@@ -127,8 +127,7 @@
                     </label>
                 </fieldset>
 
-                <input type="hidden" id="timestamp" name="timestamp"
-                    title="Date and time the application form was loaded" autocomplete="off">
+                <input type="hidden" id="timestamp" name="timestamp">
 
                 <input type="submit" value="Apply for Membership">
             </form>
@@ -139,29 +138,25 @@
                     <article class="member-card">
                         <h3>NP Membership</h3>
                         <p>For nonprofit organizations.</p>
-                        <button type="button" onclick="document.querySelector('#np-dialog').showModal()">View
-                            Benefits</button>
+                        <button type="button" id="np-benefits">View Benefits</button>
                     </article>
 
                     <article class="member-card">
                         <h3>Bronze Membership</h3>
                         <p>Great for growing businesses.</p>
-                        <button type="button" onclick="document.querySelector('#bronze-dialog').showModal()">View
-                            Benefits</button>
+                        <button type="button" id="bronze-benefits">View Benefits</button>
                     </article>
 
                     <article class="member-card">
                         <h3>Silver Membership</h3>
                         <p>More opportunities to promote your business.</p>
-                        <button type="button" onclick="document.querySelector('#silver-dialog').showModal()">View
-                            Benefits</button>
+                        <button type="button" id="silver-benefits">View Benefits</button>
                     </article>
 
                     <article class="member-card">
                         <h3>Gold Membership</h3>
                         <p>Our highest level of business support.</p>
-                        <button type="button" onclick="document.querySelector('#gold-dialog').showModal()">View
-                            Benefits</button>
+                        <button type="button" id="gold-benefits">View Benefits</button>
                     </article>
                 </div>
             </section>
@@ -170,26 +165,22 @@
         <dialog id="np-dialog">
             <h2>NP Membership Benefits</h2>
             <p>Nonprofit membership with access to chamber networking and community resources.</p>
-            <button type="button" onclick="this.closest('dialog').close()">Close</button>
-        </dialog>
+            <button type="button" class="close-dialog">Close</button>
 
         <dialog id="bronze-dialog">
             <h2>Bronze Membership Benefits</h2>
             <p>Includes networking opportunities, business resources, and event access.</p>
-            <button type="button" onclick="this.closest('dialog').close()">Close</button>
-        </dialog>
+            <button type="button" class="close-dialog">Close</button>
 
         <dialog id="silver-dialog">
             <h2>Silver Membership Benefits</h2>
             <p>Includes Bronze benefits plus additional promotional opportunities and event discounts.</p>
-            <button type="button" onclick="this.closest('dialog').close()">Close</button>
-        </dialog>
+            <button type="button" class="close-dialog">Close</button>
 
         <dialog id="gold-dialog">
             <h2>Gold Membership Benefits</h2>
             <p>Includes Silver benefits plus premium business promotion and special recognition opportunities.</p>
-            <button type="button" onclick="this.closest('dialog').close()">Close</button>
-        </dialog>
+            <button type="button" class="close-dialog">Close</button>
 
 
     </main>
