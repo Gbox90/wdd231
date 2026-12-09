@@ -1,0 +1,13 @@
+@media (min-width: 48rem) {
+    .plant-help {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .plant-help > h2 {
+        grid-column: 1 / -1;
+    }
+
+    .introduction {
+        padding: 2rem;
+    }
+}

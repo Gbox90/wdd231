@@ -1,0 +1,87 @@
+:root {
+    --primary-color: #9DBF9E;
+    --background-color: #D0D6B5;
+    --accent-color-1: #F9B5AC;
+    --accent-color-2: rgb(129, 235, 119);
+    --accent-color-3: #EE7674;
+    --text-color: #202820;
+    --dark-green: #304b36;
+    --card-color: #fff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    font-family: "Capriola", sans-serif;
+}
+
+main {
+    width: min(100% - 2rem, 70rem);
+    margin: 0 auto;
+    padding: 2rem 0 4rem;
+}
+
+main > h1 {
+    margin: 1rem 0 2rem;
+    text-align: center;
+}
+
+.introduction {
+    max-width: 50rem;
+    margin: 0 auto 2rem;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    background-color: var(--primary-color);
+}
+
+.introduction h2 {
+    margin-top: 0;
+}
+
+.introduction p,
+.plant-help article p {
+    font-family: "Gaegu", sans-serif;
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
+
+.plant-help {
+    display: grid;
+    gap: 1rem;
+}
+
+.plant-help > h2 {
+    margin-bottom: 0;
+}
+
+.plant-help article {
+    padding: 1.25rem;
+    border: 1px solid var(--dark-green);
+    border-radius: 0.75rem;
+    background-color: var(--card-color);
+}
+
+.plant-help article a {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.6rem 0.9rem;
+    border-radius: 0.4rem;
+    background-color: var(--dark-green);
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.plant-help article a:hover {
+    background-color: #1f3625;
+}
+
+a:focus-visible {
+    outline: 3px solid #1f3625;
+    outline-offset: 3px;
+}
