@@ -26,9 +26,83 @@ main {
     padding: 2rem 0 4rem;
 }
 
-main > h1 {
+h1 {
     margin: 1rem 0 2rem;
     text-align: center;
+}
+
+.site-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--primary-color);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--text-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.hamburger {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 2px solid var(--dark-green);
+    border-radius: 0.4rem;
+    background-color: var(--card-color);
+    color: var(--dark-green);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.navigation {
+    display: none;
+    position: absolute;
+    z-index: 5;
+    top: 100%;
+    right: 0;
+    left: 0;
+    background-color: var(--primary-color);
+}
+
+.navigation.open {
+    display: block;
+}
+
+.navigation ul {
+    display: grid;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 0.75rem 1rem;
+    list-style: none;
+}
+
+.navigation a {
+    display: block;
+    padding: 0.75rem;
+    border-radius: 0.35rem;
+    color: var(--text-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navigation a:hover,
+.navigation .current a {
+    background-color: var(--card-color);
+}
+
+.hamburger:focus-visible,
+.navigation a:focus-visible {
+    outline: 3px solid var(--dark-green);
+    outline-offset: 3px;
 }
 
 .introduction {
@@ -55,7 +129,7 @@ main > h1 {
     gap: 1rem;
 }
 
-.plant-help > h2 {
+.plant-help h2 {
     margin-bottom: 0;
 }
 
@@ -84,4 +158,189 @@ main > h1 {
 a:focus-visible {
     outline: 3px solid #1f3625;
     outline-offset: 3px;
+}
+
+
+
+/*plant guide page*/
+
+.plant-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.plant-card {
+    padding: 1.25rem;
+    border: 1px solid var(--dark-green);
+    border-radius: 0.75rem;
+    background-color: var(--card-color);
+}
+
+.plant-card h3 {
+    margin-top: 0;
+}
+
+.plant-card p {
+    line-height: 1.5;
+}
+
+#plant-dialog {
+    width: min(90vw, 40rem);
+    max-height: 85vh;
+    overflow: auto;
+    margin: auto;
+    padding: 1.5rem;
+    border: 2px solid var(--dark-green);
+    border-radius: 0.75rem;
+    color: var(--text-color);
+    background-color: var(--card-color);
+}
+
+#plant-dialog::backdrop {
+    background-color: rgb(0 0 0 / 55%);
+}
+
+.dialog-close {
+    float: right;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    border: 1px solid var(--dark-green);
+    border-radius: 0.4rem;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.details-button {
+    min-height: 2.75rem;
+    padding: 0.6rem 0.9rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background-color: var(--dark-green);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.details-button:hover {
+    background-color: #1f3625;
+}
+
+.plant-search {
+    display: grid;
+    gap: 0.5rem;
+    max-width: 32rem;
+    margin: 1.5rem 0;
+}
+
+.plant-search label {
+    font-weight: bold;
+}
+
+.plant-search input {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.6rem 0.75rem;
+    border: 2px solid var(--dark-green);
+    border-radius: 0.4rem;
+    background-color: var(--card-color);
+    color: var(--text-color);
+    font: inherit;
+}
+
+/* My Garden page*/
+
+.garden-layout {
+    display: grid;
+    gap: 2rem;
+}
+
+.garden-form-section,
+.garden-card {
+    padding: 1.25rem;
+    border: 1px solid var(--dark-green);
+    border-radius: 0.75rem;
+    background-color: var(--card-color);
+}
+
+#garden-form {
+    display: grid;
+    gap: 0.65rem;
+}
+
+#garden-form input,
+#garden-form select,
+#garden-form textarea {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.6rem;
+    border: 1px solid var(--dark-green);
+    border-radius: 0.35rem;
+    font: inherit;
+}
+
+.garden-items {
+    display: grid;
+    gap: 1rem;
+}
+
+.garden-card button,
+#garden-form button {
+    min-height: 2.75rem;
+    padding: 0.6rem 0.9rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background-color: var(--dark-green);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+
+/* Form-action page*/
+
+.plant-question-form {
+    max-width: 42rem;
+}
+
+.plant-question-form fieldset {
+    display: grid;
+    gap: 0.65rem;
+    padding: 1.25rem;
+    border: 1px solid var(--dark-green);
+    border-radius: 0.75rem;
+    background-color: var(--card-color);
+}
+
+.plant-question-form input,
+.plant-question-form select,
+.plant-question-form textarea {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.6rem;
+    border: 1px solid var(--dark-green);
+    border-radius: 0.35rem;
+    font: inherit;
+}
+
+.plant-question-form button {
+    min-height: 2.75rem;
+    margin-top: 1rem;
+    padding: 0.6rem 1rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background-color: var(--dark-green);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+#form-details dt {
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+#form-details dd {
+    margin-left: 0;
 }

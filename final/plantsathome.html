@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,15 +9,17 @@
     <meta name="author" content="Greisa Cajas">
     <title>Plants at Home | Beginner Houseplant Care</title>
 
-    
-    <meta property="og:description" content="Explore beginner-friendly houseplants and learn practical tips for watering and caring for plants at home.">
+
+    <meta property="og:description"
+        content="Explore beginner-friendly houseplants and learn practical tips for watering and caring for plants at home.">
     <meta property="og:image" content="">
     <meta property="og:title" content="Project Homepage: Plants at Home">
     <meta property="og:url" content="https://greisacajas.github.io/wdd231/final/plantsathome.html">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Capriola&family=Gaegu&family=Hubballi&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Capriola&family=Gaegu&family=Hubballi&display=swap"
+        rel="stylesheet">
 
 
     <link rel="stylesheet" href="styles/normalize.css">
@@ -24,25 +27,36 @@
     <link rel="stylesheet" href="styles/larger.css">
 
     <script src="scripts/navigation.js" defer></script>
-    <script src="scripts/courses.js" defer></script>
-    
+    <script type="module" src="scripts/form-action.js" defer></script>
+    <script src="#.js" defer></script>
 
-     
+
+
 </head>
+
 <body>
-    <header>
-        <img src="images/logo.svg" alt="site logo" width="24" height="24">
-        <span>Greisa Cajas</span>
-        <button id="ham-button" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"
-            aria-controls="nav-bar"></button>
+    <header class="site-header">
+        <a class="brand" href="plantsathome.html">
+            <img src="images/logo.svg" alt="" width="32" height="32">
+            <span>Plants at Home</span>
+        </a>
+
+        <button id="ham-button" class="hamburger" type="button" aria-label="Toggle navigation menu"
+            aria-expanded="false" aria-controls="nav-bar">
+            <span aria-hidden="true">☰</span>
+        </button>
+
+        <nav id="nav-bar" class="navigation" aria-label="Main navigation">
+            <ul>
+                <li class="current">
+                    <a href="plantsathome.html" aria-current="page">Home</a>
+                </li>
+                <li><a href="plant-guide.html">Plant Guide</a></li>
+                <li><a href="my-garden.html">My Garden</a></li>
+            </ul>
+        </nav>
     </header>
-    <nav id="nav-bar" class="navigation">
-        <ul>
-            <li class="current"><a href="index.html" aria-current="page">Home</a></li>
-            <li><a href="#">Plants Guide</a></li>
-            <li><a href="#">My Garden</a></li>
-        </ul>
-    </nav>
+
     <main>
         <h1>Plants at Home: For beginners</h1>
         <section class="introduction">
@@ -66,8 +80,40 @@
             <h2></h2>
         </section>
 
+        <section class="question-section" aria-labelledby="question-heading">
+            <h2 id="question-heading">Have a plant-care question?</h2>
+            <p>Share what you’re curious about and review the details you entered.</p>
+
+            <form class="plant-question-form" action="form-action.html" method="get">
+                <fieldset>
+                    <legend>Your plant-care question</legend>
+
+                    <label for="visitor-name">Your name</label>
+                    <input id="visitor-name" name="name" type="text" autocomplete="name" maxlength="40" required>
+
+                    <label for="plant-name">Plant you’re asking about</label>
+                    <input id="plant-name" name="plant" type="text" maxlength="60" required>
+
+                    <label for="question-topic">What do you want help with?</label>
+                    <select id="question-topic" name="topic" required>
+                        <option value="">Choose a topic</option>
+                        <option value="watering">Watering</option>
+                        <option value="light">Light</option>
+                        <option value="plant selection">Choosing a plant</option>
+                        <option value="other care question">Another care question</option>
+                    </select>
+
+                    <label for="question-text">Your question</label>
+                    <textarea id="question-text" name="question" rows="4" maxlength="500" required></textarea>
+                </fieldset>
+
+                <button type="submit">Review my question</button>
+            </form>
+        </section>
+
     </main>
     <footer></footer>
-    
+
 </body>
+
 </html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Save your houseplants and keep notes about their watering routines.">
+    <meta name="author" content="Greisa Cajas">
+    <title>My Garden | Plants at Home</title>
+    <script type="module" src="scripts/garden.js"></script>
+
+
+    <meta property="og:description"
+        content="Explore beginner-friendly houseplants and learn practical tips for watering and caring for plants at home.">
+    <meta property="og:image" content="">
+    <meta property="og:title" content="Project Homepage: Plants at Home">
+    <meta property="og:url" content="https://greisacajas.github.io/wdd231/final/plantsathome.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Capriola&family=Gaegu&family=Hubballi&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="#.js" defer></script>
+
+
+
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="plantsathome.html">
+            <img src="images/logo.svg" alt="" width="32" height="32">
+            <span>Plants at Home</span>
+        </a>
+
+        <button id="ham-button" class="hamburger" type="button" aria-label="Toggle navigation menu"
+            aria-expanded="false" aria-controls="nav-bar">
+            <span aria-hidden="true">☰</span>
+        </button>
+
+        <nav id="nav-bar" class="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="plantsathome.html">Home</a></li>
+                <li><a href="plant-guide.html">Plant Guide</a></li>
+                <li class="current"><a href="my-garden.html" aria-current="page">My Garden</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>My Garden</h1>
+        <p>Keep a personal list of your plants and record when you last watered them.</p>
+
+        <div class="garden-layout">
+            <section class="garden-form-section" aria-labelledby="add-plant-heading">
+                <h2 id="add-plant-heading">Add a plant</h2>
+
+                <form id="garden-form">
+                    <label for="plant-type">Plant type</label>
+                    <select id="plant-type" name="common_name" required>
+                        <option value="">Choose a plant</option>
+                    </select>
+                    <p id="plant-load-status" role="status" aria-live="polite"></p>
+
+                    <label for="nickname">Plant nickname</label>
+                    <input id="nickname" name="nickname" type="text" required maxlength="40">
+
+                    <label for="last-watered">Date last watered</label>
+                    <input id="last-watered" name="last_watered" type="date" required>
+
+                    <label for="watering-days">Watering interval in days</label>
+                    <input id="watering-days" name="watering_days" type="number" min="1" max="365" required>
+
+                    <label for="notes">Notes (optional)</label>
+                    <textarea id="notes" name="notes" rows="3"></textarea>
+
+                    <button type="submit">Add to my garden</button>
+                </form>
+            </section>
+
+            <section aria-labelledby="collection-heading">
+                <h2 id="collection-heading">My plant collection</h2>
+                <p id="garden-status" role="status" aria-live="polite"></p>
+                <div id="garden-items" class="garden-items"></div>
+            </section>
+        </div>
+    </main>
+
+    <body>
+
+    </body>
+
+</html>

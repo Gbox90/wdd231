@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Compare beginner-friendly houseplants and learn their watering needs and care tips.">
+    <meta name="author" content="Greisa Cajas">
+    <title>Plant Guide | Plants at Home</title>
+
+    <meta property="og:description"
+        content="Explore beginner-friendly houseplants and learn practical tips for watering and caring for plants at home.">
+    <meta property="og:image" content="">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Plant Guide | Plants at Home">
+    <meta property="og:description"
+        content="Compare beginner-friendly houseplants and learn their watering needs and care tips.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Capriola&family=Gaegu&family=Hubballi&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/plants.js"></script>
+
+    <script src="scripts/navigation.js" defer></script>
+    
+
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="plantsathome.html">
+            <img src="images/logo.svg" alt="" width="32" height="32">
+            <span>Plants at Home</span>
+        </a>
+
+        <button id="ham-button" class="hamburger" type="button" aria-label="Toggle navigation menu"
+            aria-expanded="false" aria-controls="nav-bar">
+            <span aria-hidden="true">☰</span>
+        </button>
+
+        <nav id="nav-bar" class="navigation" aria-label="Main navigation">
+            <ul>
+                <li>
+                    <a href="plantsathome.html">Home</a>
+                </li>
+                <li class="current"><a href="plant-guide.html" aria-current="page">Plant Guide</a></li>
+                <li><a href="my-garden.html">My Garden</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <dialog id="plant-dialog" aria-labelledby="dialog-title">
+        <button id="close-dialog" class="dialog-close" type="button" aria-label="Close plant details">
+        </button>
+        <h2 id="dialog-title"></h2>
+        <div id="dialog-details"></div>
+    </dialog>
+
+
+
+    <main>
+        <h1>Beginner-Friendly Plant Guide</h1>
+
+        <section id="care-guidance">
+            <h2>Start with the care basics</h2>
+            <p>
+                Before choosing a plant, consider the light and space in your home.
+                Check the soil before watering, and observe how your plant responds
+                as you learn its routine.
+            </p>
+        </section>
+
+        <section id="plant-list">
+            <h2>Explore the plants</h2>
+            <p>Compare each plant’s watering needs and care tips to find a good fit.</p>
+            <div class="plant-search">
+                <label for="plant-search-input">Search plant names or care guidance</label>
+                <input id="plant-search-input" type="search" placeholder="Try “low light” or “dry soil”">
+            </div>
+
+            <p id="plant-status" role="status" aria-live="polite">
+                Loading the plant guide…
+            </p>
+
+            <div id="plant-cards" class="plant-grid"></div>
+        </section>
+    </main>
+</body>
+
+</html>

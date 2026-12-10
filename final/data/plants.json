@@ -1,0 +1,123 @@
+[
+  
+  {
+    "common_name": "Golden Pothos",
+    "image": "images/golden-pothos.webp",
+    "watering": "Water when the top 1–2 inches of soil feel dry (roughly every 7–14 days).",
+    "care_tip": "Thrives in low to bright indirect light and tolerates occasional neglect.",
+    "care_tip_2": "Direct sunlight can scorch the leaves.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "Cast Iron plant",
+    "image": "images/cast-iron.webp",
+    "watering": "Water when the top 2 inches of soil are dry (roughly every 10–14 days).",
+    "care_tip": "Extremely tough and tolerant of low light, dry indoor air, and occasional neglect.",
+    "care_tip_2": "Skip heavy fertilizing—it grows very slowly and rarely needs extra nutrients, as too much fertilizer easily burns its leaf tips.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "Chinese Evergreen",
+    	"image": "images/chinese-evergreen.webp",
+    "watering": "Water when the top 1–2 inches of soil feel dry (about every 7–10 days).",
+    "care_tip": "Adapts well to low through bright indirect light; darker green varieties handle lower light better than brightly variegated ones.",
+    "care_tip_2": "Keep it away from cold drafts and AC vents, since sudden temperature drops below 60°F (15°C) cause mushy, translucent patches on its leaves.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "Peace Lily",
+    "image": "images/peace-lily.webp",
+    "watering": "Keep soil lightly and evenly moist, watering when the top inch dries out (often every 5–7 days).",
+    "care_tip": "Thrives in medium, indirect light and dramatically droops when thirsty—bouncing back quickly after a thorough drink.",
+    "care_tip_2": "Snip off spent flowers down at the base of the stem once they turn green or brown so the plant puts energy back into fresh foliage.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "Jade Plant",
+    "image": "images/jade.webp",
+    "watering": "Let soil dry out completely between waterings—usually every 2–3 weeks in warm months and 4–6 weeks in cooler periods.",
+    "care_tip": "Needs bright light (including several hours of direct sun) and gritty, fast-draining succulent soil.",
+    "care_tip_2": "Gently pinch or prune leggy stem tips in spring to encourage a sturdy, tree-like trunk and fuller branching instead of top-heavy growth.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "Aloe Vera",
+    "image": "images/aloe-vera.webp",
+    "watering": "Water deeply only after the soil is completely bone-dry (roughly every 3–4 weeks, less often in winter).",
+    "care_tip": "Requires bright, direct light and a gritty cactus/succulent mix to prevent crown and root rot.",
+    "care_tip_2": "Avoid watering directly into the center rosette of the leaves—trapped water there quickly leads to crown rot, so pour straight onto the soil instead.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "Ponytail Palm",
+    
+    "watering": "Allow soil to dry out fully between waterings (about every 2–4 weeks).",
+    "care_tip": "Its swollen trunk stores water, so it handles dry spells well and prefers bright, indirect to direct light.",
+    "care_tip_2": "Keep it snug in a slightly small pot, as it prefers being root-bound and grows best when only repotted every few years.",
+    "pet_safety": "Pet-safe (non-toxic) to cats and dogs."
+  },
+  {
+    "common_name": "Rubber plant",
+    "image": "images/rubber-plant.webp",
+    "watering": "Water when the top 2 inches of soil dry out (typically every 7–10 days, stretching longer in cooler months).",
+    "care_tip": "Prefers bright, indirect light and benefits from occasionally wiping dust off its broad, glossy leaves.",
+    "care_tip_2": "Rotate the pot a quarter-turn every couple of weeks so its tall, upright stem grows straight instead of leaning sharply toward the window.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "Prayer plant",
+    "image": "images/prayer-plant.webp",
+    "watering": "Water when the top 1 inch of soil is dry (about every 5–7 days), keeping soil consistently moist without getting waterlogged.",
+    "care_tip": "Prefers medium to bright indirect light, higher humidity, and filtered or distilled water if tap water causes crispy leaf edges.",
+    "care_tip_2": "Expect lower leaves to naturally yellow and drop over time as the plant matures into a palm-like cane—just gently peel them away rather than assuming the plant is dying.",
+    "pet_safety": "Pet-safe (non-toxic) to cats and dogs."
+  },
+  {
+    "common_name": "Dracaena Marginata",
+    "image": "images/dracaena-marginata.webp",
+    "watering": "Water when the top 2 inches of soil feel dry (roughly every 10–14 days).",
+    "care_tip": "Does well in medium to bright indirect light and is sensitive to fluoride in tap water, which can cause brown leaf tips.",
+    "care_tip_2": "Don't worry if its leaves fold straight up at night—this natural movement (nyctinasty) is healthy and normal, though leaves staying flat all night can signal too little light or low humidity.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "Snake plant",
+    "image": "images/snake-plant.webp",
+    "watering": "Let soil dry out completely between waterings—often every 2–4 weeks in warmer months and stretching to 4–8 weeks in winter.",
+    "care_tip": "Handles low to bright indirect light.",
+    "care_tip_2": "Is very prone to root rot if overwatered.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "Spider plant",
+    "image": "images/spider-plant.webp",
+    "watering": "Water when the top inch of soil dries out (typically every 7–10 days), keeping it lightly moist without soggy soil.",
+    "care_tip": "Prefers bright, indirect light.",
+    "care_tip_2": "May get brown leaf tips if exposed to harsh direct sun or fluoride/chlorine buildup.",
+    "pet_safety": "Pet-safe (non-toxic) to cats and dogs. (Note: Cats are often attracted to its grass-like leaves, and eating large amounts can still cause mild stomach upset or vomiting.)"
+  },
+  {
+    "common_name": "Fiddle-leaf Fig",
+    "image": "images/fiddle-leaf.webp",
+    "watering": "Water when the top 2 inches of soil are dry—about every 7–10 days during active growth, stretching longer in cooler/darker periods.",
+    "care_tip": "Needs bright, indirect light near a window.",
+    "care_tip_2": "Dislikes sudden swings between bone-dry and soaked soil or abrupt moves.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "ZZ plant",
+    "image": "images/zz-plant.webp",
+    "watering": "Water only after soil dries all the way through the pot—usually every 3–6 weeks.",
+    "care_tip": "Its underground rhizomes store water, making it great for low to bright indirect light and infrequent care.",
+    "care_tip_2": "Avoid overwatering, which can cause the rhizomes to rot.",
+    "pet_safety": "Toxic if chewed or ingested."
+  },
+  {
+    "common_name": "Heartleaf Philodendron",
+    "image": "images/heartleaf.webp",
+    "watering": "Water when the top 1–2 inches of soil are dry (around every 7–10 days).",
+    "care_tip": "Likes medium to bright indirect light.",
+    "care_tip_2": "Trail or climb growth nicely away from cold/hot drafts. Pinch or trim long, leggy vines just above a leaf node (the little bump where leaves and aerial roots grow). Not only does this prevent the top of the plant from looking sparse and encourage fuller, bushier branching, but you can also drop those snipped cuttings straight into a jar of water to root free baby plants.",
+    "pet_safety": "Toxic if chewed or ingested."
+  }
+]
