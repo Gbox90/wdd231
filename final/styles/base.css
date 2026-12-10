@@ -21,9 +21,21 @@ body {
 }
 
 main {
+    width: 100%;
+    margin: 0;
+    padding: 0 0 4rem;
+}
+
+main > * {
     width: min(100% - 2rem, 70rem);
-    margin: 0 auto;
-    padding: 2rem 0 4rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main > .hero,
+main > .hero2 {
+    width: 100%;
+    margin: 0 0 2rem;
 }
 
 h1 {
@@ -362,13 +374,14 @@ a:focus-visible {
     place-items: center;
     min-height: clamp(24rem, 55vw, 40rem);
     width: 100vw;
-    margin: -2rem calc(50% - 50vw) 2rem;
+    margin: 0 0 2rem;
     overflow: hidden;
     color: #fff;
     text-align: center;
 }
 
-.hero::before {
+.hero::before, 
+.hero2::before {
     position: absolute;
     z-index: -1;
     inset: 0;
@@ -376,7 +389,8 @@ a:focus-visible {
     content: "";
 }
 
-.hero-image {
+.hero-image, 
+.hero2-image {
     position: absolute;
     z-index: -2;
     inset: 0;
@@ -420,13 +434,12 @@ a:focus-visible {
     display: grid;
     place-items: center;
     min-height: clamp(14rem, 30vw, 24rem);
-    width: 100vw;
-    margin: -2rem calc(50% - 50vw) 2rem;
+    margin: -2rem 0 2rem;
     overflow: hidden;
     color: #fff;
     text-align: center;
 }
-
+/*
 .hero2::before {
     position: absolute;
     z-index: -1;
