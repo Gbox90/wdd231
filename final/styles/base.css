@@ -160,6 +160,16 @@ a:focus-visible {
     outline-offset: 3px;
 }
 
+.benefits {
+    color: black;
+    margin: 1rem;
+    padding: 1rem;
+    border: 1px solid var(--dark-green);
+    border-radius: 0.5rem;
+    background-color: var(--accent-color-1);
+
+}
+
 
 
 /*plant guide page*/
